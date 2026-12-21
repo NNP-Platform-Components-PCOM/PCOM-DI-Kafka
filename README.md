@@ -2,9 +2,27 @@
 
 Apache Kafka 3.7.1 (official upstream). Part of the NNP Data Ingestion (DI) / integration components.
 
+## Download
+
+The image is available from two registries.
+
+**Docker Hub**
+
+```bash
+docker pull docker.io/nubonativesolution/pcom-di-kafka:3.7.1
+docker pull docker.io/nubonativesolution/pcom-di-kafka:latest
+```
+
+**GitHub Container Registry**
+
+```bash
+docker pull ghcr.io/nnp-platform-components-pcom/pcom-di-kafka:3.7.1
+docker pull ghcr.io/nnp-platform-components-pcom/pcom-di-kafka:latest
+```
+
 ## Image
 
-Published to Docker Hub on every push to `main`:
+Published to Docker Hub and GitHub Container Registry on every push to `main`:
 
 ```
 docker.io/nubonativesolution/pcom-di-kafka:3.7.1
